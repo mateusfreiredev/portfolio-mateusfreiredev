@@ -9,11 +9,18 @@ const Certifications = () => {
 
   const certifications = [
     {
+      title: "Electric Power Systems",
+      organization: "University At Buffalo and The State University of New York",
+      year: "10/2025",
+      link: "https://www.coursera.org/account/accomplishments/records/D0PXQ90RFTDC"
+    },
+    {
       title: "Crash Course on Python",
       organization: "Google",
       year: "10/2025",
       link: "https://www.coursera.org/account/accomplishments/verify/BZS9ONY6DTCS"
-    },{
+    },
+    {
       title: "BackEnd Developer",
       organization: "Faculdade Descomplica",
       year: "10/2025",
